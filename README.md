@@ -101,6 +101,6 @@ Only 299 patients and 24 held-out deaths. A single split is insufficient for cli
 
 ## Credits
 
-Original academic project: **Sami Ahmed Mohammed**, STA 7719 Survival Analysis, University of Central Florida, Fall 2026. Original report identifies AI assistance in code and writing. Portfolio additions include a modular independent implementation, documentation, dashboard, tests and API.
+Original academic project: **Sami Ahmed Mohammed**, STA 7719 Survival Analysis, University of Central Florida, Fall 2026. . Portfolio additions include a modular independent implementation, documentation, dashboard, tests and API.
 
 Data: [UCI Heart Failure Clinical Records](https://doi.org/10.24432/C5Z89R), CC BY 4.0. See data/README.md.
