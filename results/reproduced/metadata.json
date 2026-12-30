@@ -1,0 +1,14 @@
+{
+  "training_patients": 224,
+  "test_patients": 75,
+  "training_events": 72,
+  "test_events": 24,
+  "seed": 42,
+  "forest_config": {
+    "depth": 5,
+    "leaf": 5,
+    "cv_cindex": 0.660862322289593
+  },
+  "forest_trees": 64,
+  "note": "Independent lightweight implementation; not exact lifelines, scikit-survival or TensorFlow reproduction. Original study metrics remain separate."
+}
